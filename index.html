@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Desert Gate: Tower Defense – Offline Desert &amp; Egypt TD Game for Android</title>
-<meta name="description" content="Desert Gate is a free offline tower defense game for Android. Build towers, lead your hero and defeat pharaohs, frost giants and volcano bosses across 30 levels in 3 worlds.">
+<meta name="description" content="Desert Gate is a free offline tower defense game for Android. Build towers, lead your hero and defeat pharaohs, frost giants, volcano and jungle bosses across 40 levels in 4 worlds, plus an Endless Mode.">
 <meta name="msvalidate.01" content="DC4AD59F2B47EE8BED5DECB38375252E">
 <link rel="canonical" href="https://muhammad-raafe.github.io/">
 <link rel="icon" href="icon.png">
 <meta name="theme-color" content="#1b120b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Desert Gate: Tower Defense – Offline TD Game for Android">
-<meta property="og:description" content="Build towers, lead your hero and defend the gate across desert, frozen and volcano worlds. Pre-register free on Google Play.">
+<meta property="og:description" content="Build towers, lead your hero and defend the gate across desert, frozen, volcano and jungle worlds. 40 levels plus Endless Mode. Pre-register free on Google Play.">
 <meta property="og:image" content="https://muhammad-raafe.github.io/hero.jpg">
 <meta property="og:url" content="https://muhammad-raafe.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 {"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],
 "name":"Desert Gate: Tower Defense TD","alternateName":["Desert Gate","Desert Gate Tower Defense","Desert Gate TD"],
 "url":"https://muhammad-raafe.github.io/","image":"https://muhammad-raafe.github.io/hero.jpg",
-"description":"Offline tower defense game for Android with a controllable hero, boss fights and 30 levels across desert, frozen and volcano worlds.",
+"description":"Offline tower defense game for Android with a controllable hero, boss fights, 40 levels across desert, frozen, volcano and jungle temple worlds, and an Endless Mode.",
 "operatingSystem":"Android","applicationCategory":"GameApplication","genre":["Tower defense","Strategy"],
 "gamePlatform":"Android","playMode":"SinglePlayer","numberOfPlayers":"1",
 "author":{"@type":"Organization","name":"Raafe Studios"},"sameAs":["https://www.instagram.com/desertgategame","https://www.tiktok.com/@desertgategame"],"trailer":{"@type":"VideoObject","name":"Desert Gate: Tower Defense trailer","contentUrl":"https://muhammad-raafe.github.io/trailer.mp4","thumbnailUrl":"https://muhammad-raafe.github.io/trailer-poster.jpg","uploadDate":"2026-12-19","description":"Gameplay trailer for Desert Gate: Tower Defense"},
@@ -31,7 +31,8 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is Desert Gate an offline game?","acceptedAnswer":{"@type":"Answer","text":"Yes. Desert Gate: Tower Defense works fully offline. You can play every level without internet."}},
 {"@type":"Question","name":"Is Desert Gate free?","acceptedAnswer":{"@type":"Answer","text":"Yes, Desert Gate is free to download and play on Android."}},
-{"@type":"Question","name":"Is Desert Gate an Egypt tower defense game?","acceptedAnswer":{"@type":"Answer","text":"The first world is a desert and ancient Egypt themed tower defense with pharaohs, mummies and scarabs. Later worlds take you to frozen lands and a volcano."}},
+{"@type":"Question","name":"Is Desert Gate an Egypt tower defense game?","acceptedAnswer":{"@type":"Answer","text":"The first world is a desert and ancient Egypt themed tower defense with pharaohs, mummies and scarabs. Later worlds take you to frozen lands, a volcano and a jungle temple."}},
+{"@type":"Question","name":"Does Desert Gate have an endless mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. Sands of Eternity is an endless mode with rotating bosses, new roads that open as you survive and Pharaoh's Deal cards that trade a bonus for a risk."}},
 {"@type":"Question","name":"Is Desert Gate a Pakistani game?","acceptedAnswer":{"@type":"Answer","text":"Yes. Desert Gate is made by an independent developer from Pakistan."}},
 {"@type":"Question","name":"Is Desert Gate like Kingdom Rush?","acceptedAnswer":{"@type":"Answer","text":"If you enjoy Kingdom Rush style tower defense with heroes and bosses, you will feel at home. Desert Gate adds a hero you control directly, multi-phase bosses and level challenges."}},
 {"@type":"Question","name":"How do I get Desert Gate?","acceptedAnswer":{"@type":"Answer","text":"Desert Gate is on Google Play. Pre-register now and it will install automatically on launch day."}}]}
@@ -42,7 +43,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--night);color:var(--sand);font:18px/1.6 'Alegreya Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--gold-hi)}
 :focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px;border-radius:6px}
 .wrap{width:min(1140px,100% - 44px);margin-inline:auto}
@@ -69,7 +70,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
  background:
   radial-gradient(60% 55% at 72% 38%,rgba(255,170,70,.55),transparent 70%),
   linear-gradient(180deg,#2b1d4a 0%,#7a3b2a 46%,#c9732e 70%,#2a1a0e 100%)}
-.hero:before{content:"";position:absolute;inset:auto 0 0;height:46%;background:url(s1.jpg) center 70%/cover;opacity:.32;filter:saturate(.9);
+.hero:before{content:"";position:absolute;inset:auto 0 0;height:46%;background:url(w-desert.jpg) center 70%/cover;opacity:.32;filter:saturate(.9);
  -webkit-mask:linear-gradient(transparent,#000 60%);mask:linear-gradient(transparent,#000 60%)}
 .hero:after{content:"";position:absolute;inset:auto 0 0;height:140px;background:linear-gradient(transparent,var(--night))}
 .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
@@ -85,7 +86,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .worlds{padding:40px 0 0}
 .worlds header{margin-bottom:34px}
 .worlds header p{margin:12px 0 0}
-.pano{display:grid;grid-template-columns:repeat(3,1fr);min-height:560px}
+.pano{display:grid;grid-template-columns:repeat(4,1fr);min-height:560px}
 .world{position:relative;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
 .world img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2;transition:transform .6s ease}
 .world:hover img{transform:scale(1.05)}
@@ -93,7 +94,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .world .txt{padding:30px 30px 34px;border-top:4px solid var(--c)}
 .world h3{font-size:clamp(26px,2.4vw,34px);color:var(--c);margin-bottom:8px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
 .world p{margin:0;color:var(--sand);max-width:34ch;font-size:16px}
-.w1{--c:var(--gold-hi)}.w2{--c:var(--ice)}.w3{--c:#ff8a5c}
+.w1{--c:var(--gold-hi)}.w2{--c:var(--ice)}.w3{--c:#ff8a5c}.w4{--c:#8fe07a}
+.world p{max-width:30ch}
 
 /* features */
 .feats{padding:100px 0 40px}
@@ -147,14 +149,15 @@ body{background-color:var(--night);background-image:url("data:image/svg+xml,%3Cs
 /* bosses */
 .bosses{padding:100px 0 20px}
 .bosses header{margin-bottom:40px}
-.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 22px}
 .boss{text-align:center}
 .boss .stage{position:relative;height:250px;display:flex;align-items:flex-end;justify-content:center;border-radius:14px 14px 0 0;background:radial-gradient(70% 60% at 50% 85%,var(--g),transparent 72%)}
 .boss .stage:after{content:"";position:absolute;bottom:6px;left:18%;right:18%;height:22px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.55),transparent 70%)}
 .boss img{position:relative;z-index:1;max-height:220px;width:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
 .boss h3{font-size:22px;color:var(--sand);margin:14px 0 2px}
 .boss p{margin:0;font-size:15px;color:var(--sand-dim)}
-.b1{--g:rgba(232,176,75,.45)}.b2{--g:rgba(143,208,255,.38)}.b3{--g:rgba(170,190,255,.4)}.b4{--g:rgba(255,110,50,.42)}
+.b1{--g:rgba(232,176,75,.45)}.b2{--g:rgba(143,208,255,.38)}.b3{--g:rgba(170,190,255,.4)}.b4{--g:rgba(255,110,50,.42)}.b5{--g:rgba(120,210,110,.38)}.b6{--g:rgba(90,220,170,.36)}
+@media (min-width:901px) and (max-width:1180px){.pano{grid-template-columns:1fr 1fr}.world{min-height:460px}}
 footer .follow{display:flex;align-items:center;gap:10px}
 @media (max-width:900px){.roster{grid-template-columns:1fr 1fr}.boss .stage{height:200px}.boss img{max-height:180px}.navr .soc{display:none}}
 @media (max-width:900px){
@@ -171,7 +174,7 @@ footer .follow{display:flex;align-items:center;gap:10px}
 </head>
 <body>
 <nav><div class="wrap">
-<a class="brand" href="#top"><img src="icon.png" alt="">Desert Gate</a>
+<a class="brand" href="#top"><img src="icon.png" width="42" height="42" alt="Desert Gate app icon">Desert Gate</a>
 <div class="navr"><div class="soc"><a href="https://www.instagram.com/desertgategame" aria-label="Desert Gate on Instagram" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.tiktok.com/@desertgategame" aria-label="Desert Gate on TikTok" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.1-2.8V9a6.2 6.2 0 1 0 5.4 6.2V8.6a7.8 7.8 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7z"/></svg></a></div><a class="play sm" href="https://play.google.com/store/apps/details?id=com.raafe.desertgate" aria-label="Pre-register on Google Play">
 <svg viewBox="0 0 30 33" aria-hidden="true"><path fill="#00d7fe" d="M1.2.6 16.6 16 1.2 31.4C.7 31 .4 30.3.4 29.5V2.5C.4 1.7.7 1 1.2.6z"/><path fill="#ffce00" d="m21.8 21.2-5.2-5.2 5.2-5.2 6.1 3.5c1.7 1 1.7 2.5 0 3.5l-6.1 3.4z"/><path fill="#ff3a44" d="M21.8 21.2 16.6 16 1.2 31.4c.6.6 1.5.6 2.6.1l18-10.3z"/><path fill="#00f076" d="M21.8 10.8 3.8.5C2.7-.1 1.8 0 1.2.6L16.6 16l5.2-5.2z"/></svg>
 <span><small>Pre-register on</small><b>Google Play</b></span></a></div>
@@ -179,43 +182,50 @@ footer .follow{display:flex;align-items:center;gap:10px}
 
 <header class="hero" id="top"><div class="wrap">
 <div>
-<img class="logo" src="logo.png" alt="Desert Gate: Tower Defense">
+<img class="logo" src="logo.png" alt="Desert Gate: Tower Defense game logo with the golden desert gate">
 <h1>Desert Gate: Tower Defense</h1>
 <p class="tag">Hold the gate. Break the bosses. Take back the sands.</p>
-<p>A free, offline tower defense game for Android. Build towers, lead your hero into battle and hold the gate against pharaohs, frost giants and volcano bosses.</p>
+<p>A free, offline tower defense game for Android. Build towers, lead your hero into battle and hold the gate against pharaohs, frost giants, volcano titans and jungle gods.</p>
 <a class="play" href="https://play.google.com/store/apps/details?id=com.raafe.desertgate">
 <svg viewBox="0 0 30 33" aria-hidden="true"><path fill="#00d7fe" d="M1.2.6 16.6 16 1.2 31.4C.7 31 .4 30.3.4 29.5V2.5C.4 1.7.7 1 1.2.6z"/><path fill="#ffce00" d="m21.8 21.2-5.2-5.2 5.2-5.2 6.1 3.5c1.7 1 1.7 2.5 0 3.5l-6.1 3.4z"/><path fill="#ff3a44" d="M21.8 21.2 16.6 16 1.2 31.4c.6.6 1.5.6 2.6.1l18-10.3z"/><path fill="#00f076" d="M21.8 10.8 3.8.5C2.7-.1 1.8 0 1.2.6L16.6 16l5.2-5.2z"/></svg>
 <span><small>Pre-register free on</small><b>Google Play</b></span></a>
-<div class="after">30 levels in 3 worlds, no internet needed. Installs automatically on launch day.</div>
+<div class="after">40 levels in 4 worlds plus Endless Mode, no internet needed. Installs automatically on launch day.</div>
 </div>
-<div class="phone"><img src="s2.jpg" alt="Desert Gate gameplay: the hero and towers fighting the Sand Pharaoh boss"></div>
+<div class="phone"><img src="shot-hero.jpg" width="1400" height="647" alt="Desert Gate gameplay: jungle towers and the hero fighting the Serpent Goddess boss in the Jungle Temple world"></div>
 </div></header>
 
 <section class="trailer" aria-labelledby="tr-h"><div class="wrap"><h2 id="tr-h">Watch the trailer</h2><div class="frame"><video controls preload="none" playsinline poster="trailer-poster.jpg"><source src="trailer.mp4" type="video/mp4">Your browser can't play this video.</video></div></div></section>
 
 <section class="worlds" aria-labelledby="worlds-h">
-<div class="wrap"><header><h2 id="worlds-h">Three worlds, one gate</h2><p class="lead">Each world brings its own enemies, bosses, hazards and music. Clear one to march into the next.</p></header></div>
+<div class="wrap"><header><h2 id="worlds-h">Four worlds, one gate</h2><p class="lead">Each world brings its own enemies, bosses, hazards and music. Clear one to march into the next.</p></header></div>
 <div class="pano">
-<article class="world w1"><img src="s1.jpg" alt="Desert and Egypt tower defense level with an oasis in Desert Gate"><div class="txt"><h3>Desert &amp; Egypt</h3><p>An Egypt tower defense world of pharaohs, mummies and scarabs. It ends with the Sand Pharaoh.</p></div></article>
-<article class="world w2"><img src="s3.jpg" alt="Frozen world tower defense level with an ice cave in Desert Gate"><div class="txt"><h3>Frozen Lands</h3><p>Ice wolves, mammoths, an Ice Queen and the mighty Frost Giant test every defense.</p></div></article>
-<article class="world w3"><img src="s5.jpg" alt="Volcano world tower defense level in Desert Gate"><div class="txt"><h3>Ember Wastes</h3><p>Lava rivers and meteor showers. The hardest levels in the game live here.</p></div></article>
+<article class="world w1"><img src="w-desert.jpg" width="1600" height="739" loading="lazy" alt="Desert and Egypt tower defense level in Desert Gate with archer towers, a mage tower and the hero guarding the gate"><div class="txt"><h3>Desert &amp; Egypt</h3><p>An Egypt tower defense world of pharaohs, mummies and scarabs. It ends with the Sand Pharaoh.</p></div></article>
+<article class="world w2"><img src="w-frozen.jpg" width="1600" height="739" loading="lazy" alt="Frozen Lands tower defense level in Desert Gate with ice towers around a frozen lake"><div class="txt"><h3>Frozen Lands</h3><p>Ice wolves, mammoths, an Ice Queen and the mighty Frost Giant test every defense.</p></div></article>
+<article class="world w3"><img src="w-volcano.jpg" width="1600" height="739" loading="lazy" alt="Ember Wastes volcano tower defense level in Desert Gate with lava rivers and fire towers"><div class="txt"><h3>Ember Wastes</h3><p>Lava rivers and meteor showers, with the Obsidian Warlord and the Molten Colossus waiting at the end.</p></div></article>
+<article class="world w4"><img src="w-jungle.jpg" width="1600" height="739" loading="lazy" alt="Jungle Temple tower defense level in Desert Gate with a waterfall, a rope bridge and jade towers"><div class="txt"><h3>Jungle Temple</h3><p>Monsoon rain, jaguars and temple guardians. The newest and hardest world, ruled by the Gorilla King and the Serpent Goddess.</p></div></article>
 </div>
 </section>
 
 <section class="bosses" aria-labelledby="boss-h"><div class="wrap">
-<header><h2 id="boss-h">Meet the bosses</h2><p class="lead">Each world ends with a boss that changes the fight. Some of them come back for a second round.</p></header>
+<header><h2 id="boss-h">Meet the bosses</h2><p class="lead">Every world has two bosses that change the fight. Some of them come back for a second round.</p></header>
 <div class="roster">
-<div class="boss b1"><div class="stage"><img src="boss-pharaoh.png" alt="Sand Pharaoh boss" loading="lazy"></div><h3>Sand Pharaoh</h3><p>Desert &amp; Egypt</p></div>
-<div class="boss b2"><div class="stage"><img src="boss-giant.png" alt="Frost Giant boss" loading="lazy"></div><h3>Frost Giant</h3><p>Frozen Lands</p></div>
-<div class="boss b3"><div class="stage"><img src="boss-queen.png" alt="Ice Queen boss" loading="lazy"></div><h3>Ice Queen</h3><p>Frozen Lands</p></div>
-<div class="boss b4"><div class="stage"><img src="boss-colossus.png" alt="Molten Colossus boss" loading="lazy"></div><h3>Molten Colossus</h3><p>Ember Wastes</p></div>
+<div class="boss b1"><div class="stage"><img src="boss-pharaoh.png" width="179" height="210" alt="Sand Pharaoh, the golden pharaoh boss of the desert world" loading="lazy"></div><h3>Sand Pharaoh</h3><p>Desert &amp; Egypt</p></div>
+<div class="boss b2"><div class="stage"><img src="boss-giant.png" width="230" height="234" alt="Frost Giant, the armored ice giant boss of the frozen world" loading="lazy"></div><h3>Frost Giant</h3><p>Frozen Lands</p></div>
+<div class="boss b3"><div class="stage"><img src="boss-queen.png" width="194" height="211" alt="Ice Queen, the frost sorceress boss of the frozen world" loading="lazy"></div><h3>Ice Queen</h3><p>Frozen Lands</p></div>
+<div class="boss b4"><div class="stage"><img src="boss-colossus.png" width="162" height="192" alt="Molten Colossus, the giant lava rock boss of the volcano world" loading="lazy"></div><h3>Molten Colossus</h3><p>Ember Wastes</p></div>
+<div class="boss b5"><div class="stage"><img src="boss-gorilla.png" width="264" height="300" alt="Gorilla King, the giant silverback boss of the jungle temple world" loading="lazy"></div><h3>Gorilla King</h3><p>Jungle Temple</p></div>
+<div class="boss b6"><div class="stage"><img src="boss-serpent.png" width="223" height="300" alt="Serpent Goddess, the snake-bodied final boss of the jungle temple world" loading="lazy"></div><h3>Serpent Goddess</h3><p>Jungle Temple</p></div>
 </div>
 </div></section>
 
 <section class="feats"><div class="wrap">
 <div class="row">
-<div class="shot"><img src="s6.jpg" alt="Boss fight against the Ice Queen in Desert Gate tower defense"></div>
+<div class="shot"><img src="f-hero.jpg" width="1400" height="647" loading="lazy" alt="The hero blocking enemies beside jungle towers while the Gorilla King boss attacks in Desert Gate"></div>
 <div><h2>Fight beside your towers</h2><p>Your hero is on the battlefield, not in a menu. Tap the road to move him, block enemies at the right moment and call down Fire Pit, Blast and Storm when a wave breaks through.</p><p>Bosses rise again for a second phase just when you think the level is won.</p></div>
+</div>
+<div class="row flip">
+<div class="shot"><img src="f-endless.jpg" width="1400" height="848" loading="lazy" alt="Pharaoh's Deal screen in Desert Gate Endless Mode with three blessing cards to choose from"></div>
+<div><h2>Endless Mode</h2><p>Sands of Eternity never ends. Survive wave after wave as bosses rotate, new roads open at waves 15 and 30, and the enemies keep getting tougher.</p><p>Every 10 waves the Pharaoh offers a deal: take a bonus, pay a price. How far can you go?</p></div>
 </div>
 <div class="more">
 <div><h3>Two paths per tower</h3><p>Every tower branches into two specialisations. Pick the one that fits the map.</p></div>
@@ -230,7 +240,8 @@ footer .follow{display:flex;align-items:center;gap:10px}
 <div>
 <details open><summary>Is Desert Gate an offline game?</summary><p>Yes. Desert Gate: Tower Defense works fully offline. You can play every level without internet.</p></details>
 <details><summary>Is Desert Gate free?</summary><p>Yes, Desert Gate is free to download and play on Android.</p></details>
-<details><summary>Is Desert Gate an Egypt tower defense game?</summary><p>The first world is a desert and ancient Egypt themed tower defense with pharaohs, mummies and scarabs. Later worlds take you to frozen lands and a volcano.</p></details>
+<details><summary>Is Desert Gate an Egypt tower defense game?</summary><p>The first world is a desert and ancient Egypt themed tower defense with pharaohs, mummies and scarabs. Later worlds take you to frozen lands, a volcano and a jungle temple.</p></details>
+<details><summary>Does Desert Gate have an endless mode?</summary><p>Yes. Sands of Eternity is an endless mode with rotating bosses, new roads that open as you survive and Pharaoh's Deal cards that trade a bonus for a risk.</p></details>
 </div>
 <div>
 <details><summary>Is Desert Gate a Pakistani game?</summary><p>Yes. Desert Gate is made by an independent developer from Pakistan.</p></details>
@@ -240,7 +251,7 @@ footer .follow{display:flex;align-items:center;gap:10px}
 </div>
 </div></section>
 
-<section class="final"><img src="s5.jpg" alt=""><div class="wrap">
+<section class="final"><img src="final.jpg" width="1600" height="739" loading="lazy" alt="Desert Gate boss level with towers defending the gate against the Sand Pharaoh"><div class="wrap">
 <h2>Can you hold the gate?</h2>
 <p>Pre-register now and be ready on launch day.</p>
 <a class="play" href="https://play.google.com/store/apps/details?id=com.raafe.desertgate">
